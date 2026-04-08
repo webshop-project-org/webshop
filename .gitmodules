@@ -1,0 +1,3 @@
+[submodule "frontend"]
+	path = webshop-frontend
+	url = https://github.com/webshop-project-org/webshop-frontend.git
